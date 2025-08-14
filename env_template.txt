@@ -1,0 +1,11 @@
+# Copy this file to .env and add your API keys
+# Keep the .env file private and never commit it to version control!
+
+# Apollo.io API Key (for company and contact data)
+APOLLO_API_KEY=your_apollo_api_key_here
+
+# SerpAPI Key (for web search and company details)
+SERPAPI_API_KEY=your_serpapi_key_here
+
+# OpenRouter API Key (for AI/LLM services)
+OPENROUTER_API_KEY=your_openrouter_api_key_here 

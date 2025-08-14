@@ -1,0 +1,30 @@
+# Core dependencies for Executive Contact Scraper - Elevator Companies Pipeline
+
+# HTTP requests and API communication
+requests>=2.31.0
+
+# Data manipulation and Excel export
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# LLM integration via OpenRouter
+langchain>=0.1.0
+langchain-openai>=0.0.5
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Data validation and serialization
+pydantic>=2.0.0
+
+# Date and time handling
+python-dateutil>=2.8.0
+
+# Optional: For enhanced data processing
+numpy>=1.26.0
+
+# Optional: For timezone support
+pytz>=2020.1
+
+# Optional: For timezone data
+tzdata>=2022.7 
